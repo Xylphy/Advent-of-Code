@@ -1,6 +1,10 @@
 [package]
-name = "Advent-of-Code-2025"
+name = "Advent-of-Code-Year"
 version = "0.1.0"
-edition = "2021"
+edition = "2024"
 
 [dependencies]
+elfcode = "0.1.2"
+
+[build-dependencies]
+elfcode-build = "0.1.2"
