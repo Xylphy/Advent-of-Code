@@ -8,3 +8,12 @@ elfcode = "0.1.2"
 
 [build-dependencies]
 elfcode-build = "0.1.2"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
+nursery = { level = "deny", priority = -1 }
+deprecated = { level = "deny", priority = -1 }
+
+[lints]
+workspace = true
